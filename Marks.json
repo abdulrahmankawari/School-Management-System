@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "Salman Khan",
+    "Roll_no": "NP01001",
+    "Course": "BBA",
+    "Subjects": {
+      "Principles of Management": 80,
+      "Business Economics": 90,
+      "Financial Accounting": 50,
+      "Marketing Management": 60
+    }
+  }
+]

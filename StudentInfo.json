@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "Abdul Rahman",
+    "Roll_no": "NP070082",
+    "Section": "A19",
+    "Age": 20,
+    "Gender": "Male",
+    "Email": "abdul123@gmail.com",
+    "Phone": "9812194100",
+    "Address": "Jaukh-04",
+    "DOB": "2060-12-15",
+    "Blood_Group": null,
+    "Guardian_Name": "Jamir Kawari"
+  },
+  {},
+  {
+    "Name": "Umar",
+    "Roll_no": "102",
+    "Section": "A20",
+    "Age": 16,
+    "Gender": "Male",
+    "Email": "umar@123",
+    "Phone": "985645645",
+    "Address": "tikaThali",
+    "DOB": "2026",
+    "Blood_Group": "no",
+    "Guardian_Name": "Jamir kawari"
+  },
+  {},
+  {},
+  {
+    "Name": "Salman Khan",
+    "Roll_no": "NP01001",
+    "Section": "A01",
+    "Age": 60,
+    "Gender": "Male",
+    "Email": "SalmanKhan@gmail.com",
+    "Phone": "98----",
+    "Address": "Bandra, mubai",
+    "DOB": "2080",
+    "Blood_Group": null,
+    "Guardian_Name": "slim Khan"
+  }
+]
